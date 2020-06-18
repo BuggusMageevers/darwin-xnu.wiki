@@ -1,5 +1,5 @@
 # Welcome to **Sarwin**
-This repository is dedicated to an academic exercise involving translation of the Darwin-XNU kernel to Swift, developing my personal knowledge of how kernels work, and deepening my understanding of Swift, C, and Assembly.
+This repository is dedicated to an academic exercise involving translation of the Darwin-XNU kernel to Swift, developing my personal knowledge of how kernels work, and deepening my understanding of Swift, C, and Assembly.  Thus, Sarwin is Swift Darwin.  Contrived, yes, and a different name may develop in time.
 
 ## Why Did I Choose Darwin-XNU?
 Mainly because I love Apple, Inc.  However, there are other advantages.  Darwin is based upon years of development:  first for it’s design paradigm and components (e.g. [UNIX](http://www.unix.org/), [BSD](https://www.freebsd.org/), [OSF](https://en.wikipedia.org/wiki/Open_Software_Foundation/)), then it’s predecessors (name Mac OS 8 and 9), and then it’s own development from the inception of Mac OS X and onward.  Darwin also has more than enough implementation to keep me busy in my research endeavor.
